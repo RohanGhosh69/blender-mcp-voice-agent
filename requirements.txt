@@ -1,0 +1,11 @@
+ollama
+mcp
+python-dotenv
+gradio-client
+numpy
+sounddevice
+faster-whisper
+
+# Separate runtime required for image-to-3D mode ('p'):
+# Hunyuan3D-2 WinPortable (runs via its own python_standalone\python.exe)
+# Configure HY_DIR, HY_PYTHON, and HY_MODELS in .env — see README.md
