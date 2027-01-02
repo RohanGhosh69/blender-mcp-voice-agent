@@ -1,4 +1,13 @@
-# Voice-Controlled 3D Blender Scene Agent (MCP)
+# C-Lab Project (2A) — Voice-Controlled 3D Blender Scene Agent (MCP)
+
+**AI Project 2 · C-Lab Project (2A)**
+
+> This repository is an official build under **C-Lab**, developed as second **AI Project** on the **AI Project Path**—engineered for local-first, production-minded 3D automation with zero cloud dependencies.
+
+> ### 🌐 Live Showcase Website
+> **(https://blender-mcp-showcase.pages.dev/)**
+> 
+> *Visit the website for the interactive architecture breakdown, visual demos, and full project overview before diving into the setup below.*
 
 A fully local AI agent powered by **Ollama** (`qwen3.5:9b-q4_K_M`), **Model Context Protocol (MCP)**, **Faster-Whisper**, and **Hunyuan3D-2** that builds, modifies, lights, and populates Blender scenes using voice, text, or reference images. Engineered for consumer hardware using sequential GPU VRAM swapping so a reasoning LLM and a 3D diffusion model never compete for memory.
 
@@ -139,8 +148,8 @@ All tools are exposed by `server.py` via `MCPServer("BlenderBridge")`:
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/RohanGhosh69/](https://github.com/RohanGhosh69/)<blender-mcp-voice-agent>.git
-cd <blender-mcp-voice-agent>
+git clone [https://github.com/RohanGhosh69/blender-mcp-voice-agent.git](https://github.com/RohanGhosh69/blender-mcp-voice-agent.git)
+cd blender-mcp-voice-agent
 ```
 
 ### 2. Install Python Dependencies
@@ -181,7 +190,8 @@ _(Also update `BLENDER_EXE` inside `start_jarvis.bat` if you plan to use the bat
 2. Select `addon.py` and enable **MCP Blender Bridge**.
 3. In the **3D Viewport**, press `N` to open the sidebar, switch to the **MCP** tab, and click **Start MCP Server**.
 4. Confirm the status reads `Status: Listening (9876)`.
-5. Keep in mind the Local Blender file you get from the repo has a heavy-Pikachu model so if the file fails to load in your device just delete and create a new default file or you can just order in the terminal , the model will take care of it.
+5. Keep in mind the Local Blender file you get from the repo has a heavy Pikachu model so if the file fails to load on your device, just delete it and create a new default file—or tell the agent in the terminal and it will handle it.
+
 ---
 
 ## Usage
@@ -230,3 +240,7 @@ It should print your current scene hierarchy and add a UV sphere at `(2, 0, 1)`.
 ## Security Note
 
 `addon.py` executes incoming Python snippets using `exec(code, {"bpy": bpy})` over a local TCP socket. **Never expose port `9876` to a public network or bind `BLENDER_HOST` to `0.0.0.0`.** Keep `BLENDER_HOST` strictly set to `127.0.0.1` (localhost only).
+
+---
+
+_Built as **AI Project 2** under **C-Lab Project (2A)** by Rohan Ghosh._
