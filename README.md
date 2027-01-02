@@ -1,6 +1,6 @@
-# C-Lab Project (2A) — Voice-Controlled 3D Blender Scene Agent (MCP)
+# C-Lab Project (2B) — Voice-Controlled 3D Blender Scene Agent (MCP)
 
-**AI Project 2 · C-Lab Project (2A)**
+**AI Project 2 · C-Lab Project (2B)**
 
 > This repository is an official build under **C-Lab**, developed as second **AI Project** on the **AI Project Path**—engineered for local-first, production-minded 3D automation with zero cloud dependencies.
 
